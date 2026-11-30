@@ -245,7 +245,7 @@ body.explain-only header h1{margin-bottom:18px}
   <header>
     <div class="headtop">
       <div class="headtext">
-      <h1>Sheldrick Number Calculator <span class="ver" title="Page version (UTC build time)">202610201723</span></h1>
+      <h1>Sheldrick Number Calculator <span class="ver" title="Page version (UTC build time)">202611301843</span></h1>
       <p>The Sheldrick number (GMSN) shows how many co-authorship steps separate someone from <a
         href="https://en.wikipedia.org/wiki/George_M._Sheldrick" target="_blank" rel="noopener">George M. Sheldrick</a>
         (1942–2025). It is analogous to the Erdős number, but for crystallographers.</p>
@@ -940,9 +940,9 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 <script type="application/json" id="gms-data">
 {"provenance":{
  "dataset": "George M. Sheldrick co-author roster for the Sheldrick-number (GMSN) calculator",
- "version": "2026-10-06.1",
+ "version": "2026-11-30.1",
  "extracted": "2026-10-05",
- "cleaned": "2026-10-06",
+ "cleaned": "2026-11-30",
  "centre": {"name":"George M. Sheldrick (1942-2025)","openalex":"A5042885999"},
  "sources": [
   {"$join":[
@@ -980,7 +980,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
  "counts": {
   "items": {"p":807},
   "people": 1068,
-  "status": {"active":1045,"unreachable":23},
+  "status": {"active":1047,"unreachable":21},
   "distance1_pubs": 1068,
   "distance1_pubs_datasets": 1068,
   "distance1_all": 1068,
@@ -1006,8 +1006,14 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
     "unchanged, so no result changes."]},
   {"$join":[
     "Version 2026-10-06.1 (6 Oct 2026): the 37 single-author papers removed from the ",
-    "embedded data; they create no links, so no result changes."]}],
- "sha256_items_people": "74f45e49e5f8f8c28d3831a5a56fac7429307801d18cfd5052a1873a92a98ecf",
+    "embedded data; they create no links, so no result changes."]},
+  {"$join":[
+    "Version 2026-11-30.1 (30 Nov 2026): G. Klebe (P0702) given OpenAlex A5005420915 ",
+    "and ORCID 0000-0002-4913-390X; W. Massa (P0787) given OpenAlex A5037933314 and ",
+    "ORCID 0000-0001-8131-2222 (user-supplied; each record carries that ORCID, Philipps ",
+    "University of Marburg). Both were unreachable; now active. GMSN = 1 for both is ",
+    "unchanged; others may now reach Sheldrick through them."]}],
+ "sha256_items_people": "160ba832444033c116252c1c783c92dd6320424e3fad2eb7ea2999b4f8b3ed30",
  "sha256_method": {"$join":[
    "sha256 of json.dumps({'items','people'}, ensure_ascii=False, ",
    "separators=(',',':'), sort_keys=True)"]}
@@ -2549,7 +2555,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 ["Said Kitane","J476","A5090473981","","active","","","Kitane, Said","P0700"],
 ["Ulrich Klages","J368 J369","A5002638570","","active","","","Klages, Ulrich","P0300"],
 ["G. Klar","J468","","","unreachable","","","Klar, G.","P0701"],
-["G. Klebe","J498","","","unreachable","","","Klebe, G.","P0702"],
+["G. Klebe","J498","A5005420915","0000-0002-4913-390X","active","","","Klebe, G.","P0702"],
 ["Reinhard Klement","J735","A5027079371","","active","","","Klement, Reinhard","P0703"],
 ["Henry Klemp","J805","A5039480292 A5137561122","0000-0002-3147-3017","active","","","Klemp, Henry","P0704"],
 ["Ursula Kliebisch","J473","A5075711166","","active","","","Kliebisch, Ursula","P0705"],
@@ -2718,7 +2724,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 ["Michael Marsch","J419 J498","A5034046732","","active","","","Marsch, Michael","P0316"],
 ["Colin J. Marsden","J069 J070 J071 J076 J080 J140","A5002846136 A5052682250 A5068794516","","active","","","Marsden, Colin J.","P0084"],
 ["José Martin","J496","A5020545764 A5103491443","0000-0002-9107-0068","active","","","Martin, José | Martin, Jose","P0786"],
-["W. Massa","J498","","","unreachable","","","Massa, W.","P0787"],
+["W. Massa","J498","A5037933314","0000-0001-8131-2222","active","","","Massa, W.","P0787"],
 ["Pedro M. Matias","J662","A5063144012","0000-0001-6170-451X","active","","","Matias, Pedro M.","P0788"],
 ["Andrew May","J589 J630","","","unreachable","A5002605844 A5079395131","","May, Andrew","P0317"],
 ["Martin J. Mays","J130 J132 J153","","","unreachable","","","Mays, Martin J.","P0195"],
@@ -3389,8 +3395,8 @@ const PAUSE_MS = 125; // ~8 requests/second, below OpenAlex's keyless limit of 1
 // The roster is embedded in this file, so a copy that lost its tail in transit - a snippet
 // pasted into a mail, an interrupted download - must not quietly behave like a smaller roster.
 // These two constants are written when the page is built, and the block is checked against them.
-const DATA_CHARS = 227799;
-const DATA_SHA256 = "a64f5b1b928d2533e2965c93336d486ab23b005f292fb62b7d482e91f0bba95c";
+const DATA_CHARS = 228281;
+const DATA_SHA256 = "e00fcfabfb1a772cf5bb49acac559682b202fe93cfeeb3c225fe941ad06b6a8a";
 const DATA_TEXT = (document.getElementById("gms-data") || {textContent: ""}).textContent;
 let dataBlocked = null; // set when a check fails: the page then refuses to compute
 function dataAlarm(msg) {
