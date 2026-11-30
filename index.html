@@ -245,7 +245,7 @@ body.explain-only header h1{margin-bottom:18px}
   <header>
     <div class="headtop">
       <div class="headtext">
-      <h1>Sheldrick Number Calculator <span class="ver" title="Page version (UTC build time)">202611301843</span></h1>
+      <h1>Sheldrick Number Calculator <span class="ver" title="Page version (UTC build time)">202611301918</span></h1>
       <p>The Sheldrick number (GMSN) shows how many co-authorship steps separate someone from <a
         href="https://en.wikipedia.org/wiki/George_M._Sheldrick" target="_blank" rel="noopener">George M. Sheldrick</a>
         (1942–2025). It is analogous to the Erdős number, but for crystallographers.</p>
@@ -940,7 +940,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 <script type="application/json" id="gms-data">
 {"provenance":{
  "dataset": "George M. Sheldrick co-author roster for the Sheldrick-number (GMSN) calculator",
- "version": "2026-11-30.1",
+ "version": "2026-11-30.2",
  "extracted": "2026-10-05",
  "cleaned": "2026-11-30",
  "centre": {"name":"George M. Sheldrick (1942-2025)","openalex":"A5042885999"},
@@ -980,7 +980,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
  "counts": {
   "items": {"p":807},
   "people": 1068,
-  "status": {"active":1047,"unreachable":21},
+  "status": {"active":1052,"unreachable":16},
   "distance1_pubs": 1068,
   "distance1_pubs_datasets": 1068,
   "distance1_all": 1068,
@@ -1012,8 +1012,17 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
     "and ORCID 0000-0002-4913-390X; W. Massa (P0787) given OpenAlex A5037933314 and ",
     "ORCID 0000-0001-8131-2222 (user-supplied; each record carries that ORCID, Philipps ",
     "University of Marburg). Both were unreachable; now active. GMSN = 1 for both is ",
-    "unchanged; others may now reach Sheldrick through them."]}],
- "sha256_items_people": "160ba832444033c116252c1c783c92dd6320424e3fad2eb7ea2999b4f8b3ed30",
+    "unchanged; others may now reach Sheldrick through them."]},
+  {"$join":[
+    "Version 2026-11-30.2 (30 Nov 2026): five unreachable co-authors given the OpenAlex ",
+    "record OpenAlex now lists on their joint paper with Sheldrick: W. Hinrichs (J468) ",
+    "A5015833918, ORCID 0000-0002-0435-4565; P. Berges (J468) A5103514678; G. Klar ",
+    "(J468) A5111717834; Lev N. Sidorov (J740) A5108555830; Howard Robinson (J587) ",
+    "A5078223433, ORCID 0000-0001-7523-4678. That record and ORCID were moved from ",
+    "Ward T. Robinson, who kept them after the old roster's Robinson merge was undone; ",
+    "Ward keeps A5026634907 (Canterbury) and A5042815583 (on J636). All seven are ",
+    "GMSN 1 as before; chains through Howard Robinson's record now name him."]}],
+ "sha256_items_people": "313b82589fbfce95446c4dcd7103f50b37afa18619becd27cacbb826e0c997c1",
  "sha256_method": {"$join":[
    "sha256 of json.dumps({'items','people'}, ensure_ascii=False, ",
    "separators=(',',':'), sort_keys=True)"]}
@@ -1923,7 +1932,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 ["Matthew M. Benning","J763","A5074380404","","active","","","Benning, Matthew M.","P0429"],
 ["Dieter Bentmann","J197 J362","A5048542372","","active","","","Bentmann, Dieter","P0245"],
 ["Joel Berendzen","J730","A5013604627","0000-0002-9454-9074","active","","","Berendzen, Joel","P0430"],
-["P. Berges","J468","","","unreachable","","","Berges, P.","P0431"],
+["P. Berges","J468","A5103514678","","active","","","Berges, P.","P0431"],
 ["Maria D. Bermudez","J447 J494 J495","A5072613614 A5100860301","0000-0002-5366-8165","active","","","Bermudez, Maria D. | Bermúdez, María D.","P0157"],
 ["Ivan Bernal","J433","A5067547909 A5006263102","0000-0002-8168-5907","active","","","Bernal, Ivan","P0432"],
 ["John Berrisford","J806","A5087973270","0000-0003-4442-5871","active","","","Berrisford, John","P0433"],
@@ -2387,7 +2396,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 ["Rolf Hilgenfeld","J375","A5045562414","0000-0001-8850-2977","active","","","Hilgenfeld, Rolf","P0641"],
 ["Wolfgang Hiller","J367 J534","A5013486633","","active","","","Hiller, Wolfgang","P0287"],
 ["Sebastian Himmel","J767","A5081789973","","active","","","Himmel, Sebastian","P0642"],
-["W. Hinrichs","J468","","","unreachable","","","Hinrichs, W.","P0643"],
+["W. Hinrichs","J468","A5015833918","0000-0002-0435-4565","active","","","Hinrichs, W.","P0643"],
 ["Fumitoshi Hirayama","J375 J411 J706","A5015362633","0000-0002-8356-1641","active","","","Hirayama, Fumitoshi","P0181"],
 ["Hans Hluchy","J188 J301","A5053102510","","active","","","Hluchy, Hans","P0288"],
 ["Manfredo Hoerner","J534","A5109426947","0000-0002-1683-1998","active","","","Hoerner, Manfredo | Hörner, Manfredo | Horner, Manfredo","P0644"],
@@ -2554,7 +2563,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 ["Michael Kirkup","J347","A5062867120","","active","","","Kirkup, Michael","P0699"],
 ["Said Kitane","J476","A5090473981","","active","","","Kitane, Said","P0700"],
 ["Ulrich Klages","J368 J369","A5002638570","","active","","","Klages, Ulrich","P0300"],
-["G. Klar","J468","","","unreachable","","","Klar, G.","P0701"],
+["G. Klar","J468","A5111717834","","active","","","Klar, G.","P0701"],
 ["G. Klebe","J498","A5005420915","0000-0002-4913-390X","active","","","Klebe, G.","P0702"],
 ["Reinhard Klement","J735","A5027079371","","active","","","Klement, Reinhard","P0703"],
 ["Henry Klemp","J805","A5039480292 A5137561122","0000-0002-3147-3017","active","","","Klemp, Henry","P0704"],
@@ -2976,8 +2985,8 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
  "",
  "Robiette, Alan G.",
  "P0010"],
-["Howard Robinson","J587","","","unreachable","","","Robinson, Howard","P0896"],
-["Ward T. Robinson","J542 J636","A5026634907 A5042815583 A5078223433","0000-0001-7523-4678","active","","","Robinson, Ward T.","P0346"],
+["Howard Robinson","J587","A5078223433","0000-0001-7523-4678","active","","","Robinson, Howard","P0896"],
+["Ward T. Robinson","J542 J636","A5026634907 A5042815583","","active","","","Robinson, Ward T.","P0346"],
 ["Christian Robl","J543 J544","A5010801909","0000-0002-8780-9245","active","","","Robl, Christian","P0347"],
 ["William Rochira","J806","A5090249555","0000-0002-2009-5129","active","","","Rochira, William","P0897"],
 ["Allen L. Rodgers","J120","A5061774783","","active","","","Rodgers, Allen L.","P0898"],
@@ -3140,7 +3149,7 @@ href="https://sites.google.com/oakland.edu/grossman/home/the-erdoes-number-proje
 ["Kathryn Shelley","J806","A5014331481","0000-0003-2206-7778","active","","","Shelley, Kathryn","P0949"],
 ["Ronald Shin","J704","A5014074824","","active","","","Shin, Ronald","P0950"],
 ["Navdeep S. Sidhu","J777 J793 J794 J796","A5062461815 A5109920780","0000-0001-5155-4271","active","","","Sidhu, Navdeep S.","P0148"],
-["Lev N. Sidorov","J740","","","unreachable","","","Sidorov, Lev N.","P0951"],
+["Lev N. Sidorov","J740","A5108555830","","active","","","Sidorov, Lev N.","P0951"],
 ["Heinz Sieger","J375","A5064835760","","active","","","Sieger, Heinz","P0952"],
 ["Larry C. Sieker","J652 J696 J720","A5111774273","","active","","","Sieker, Larry C.","P0216"],
 ["Thomas Simonson","J746","A5033410644","0000-0002-5117-7338","active","","","Simonson, Thomas","P0953"],
@@ -3395,8 +3404,8 @@ const PAUSE_MS = 125; // ~8 requests/second, below OpenAlex's keyless limit of 1
 // The roster is embedded in this file, so a copy that lost its tail in transit - a snippet
 // pasted into a mail, an interrupted download - must not quietly behave like a smaller roster.
 // These two constants are written when the page is built, and the block is checked against them.
-const DATA_CHARS = 228281;
-const DATA_SHA256 = "e00fcfabfb1a772cf5bb49acac559682b202fe93cfeeb3c225fe941ad06b6a8a";
+const DATA_CHARS = 229026;
+const DATA_SHA256 = "1a3b45cc363b7908ea29b1715c548214d07630ca79f5e934c2c3693794732408";
 const DATA_TEXT = (document.getElementById("gms-data") || {textContent: ""}).textContent;
 let dataBlocked = null; // set when a check fails: the page then refuses to compute
 function dataAlarm(msg) {
